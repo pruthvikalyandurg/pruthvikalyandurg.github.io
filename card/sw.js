@@ -1,5 +1,5 @@
-const C='card-v1';
-const F=['./','manifest.json','icon-192.png','icon-512.png'];
+const C='card-v2';
+const F=['./','manifest.json','icon-192.png','icon-512.png','pruthvi-kalyandurg.vcf'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(F)))});
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
