@@ -199,6 +199,9 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(1.9rem,4.2vw,4rem)
 .paper:hover .a{transform:translateX(.5rem)}
 .all{display:inline-flex;gap:.7rem;margin-top:2.2rem;font-family:var(--mono);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:.3rem;transition:gap .3s var(--ease),color .2s}
 .all:hover{gap:1.2rem;color:var(--gfp)}
+.recog{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(2rem,6vw,6rem);align-items:center}
+.cert a{display:block;box-shadow:0 34px 60px -34px rgba(15,18,15,.5)}
+.cert img{display:block;width:100%;height:auto}
 
 /* ── contact ── */
 .contact{min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:var(--night)}
@@ -226,6 +229,7 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(1.9rem,4.2vw,4rem)
 
 /* ── responsive ── */
 @media(max-width:900px){
+  .recog{grid-template-columns:1fr}.cert{max-width:340px}
   .nav-links{display:none}.menu-btn{display:inline-block}
   .hero{flex-direction:column;align-items:stretch}
   .hero-in{padding-top:6.5rem;padding-bottom:2rem;order:1}
@@ -527,14 +531,19 @@ h2{font-family:var(--display);font-weight:500;font-size:clamp(1.9rem,4.2vw,4rem)
 
 <!-- RECOGNITION -->
 <section id="recognition" class="papers">
-  <div class="wrap">
-    <span class="label">Recognition</span>
-    <h2 data-r>An award for building sustainably.</h2>
-    <p class="sum" data-r>Recognised for entrepreneurship in sustainable development.</p>
-    <div class="paper" data-r>
-      <span class="y">2026</span>
-      <span><span class="t">Carnegie-Langenskiöld Impacts Scholarship for Entrepreneurship in Sustainable Development</span><span class="j"><span>Stockholm, December 2026</span></span></span>
+  <div class="wrap recog">
+    <div>
+      <span class="label">Recognition</span>
+      <h2 data-r>An award for building sustainably.</h2>
+      <p class="sum" data-r>Recognised for entrepreneurship in sustainable development.</p>
+      <div class="paper" data-r>
+        <span class="y">2026</span>
+        <span><span class="t">Carnegie-Langenskiöld Impacts Scholarship for Entrepreneurship in Sustainable Development</span><span class="j"><span>Stockholm, December 2026</span></span></span>
+      </div>
     </div>
+    <figure class="cert">
+      <a href="images/web/certificate.jpg" data-lb="Carnegie-Langenskiöld Impacts scholarship, Stockholm, December 2026" data-clip><img src="images/web/certificate.jpg" alt="Framed certificate: Carnegie-Langenskiöld Impacts scholarship for entrepreneurship in sustainable development, awarded to Pruthvi Kalyandurg, Stockholm, December 2026" loading="lazy" width="760" height="1040"></a>
+    </figure>
   </div>
 </section>
 </main>
